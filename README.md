@@ -1158,3 +1158,6 @@ Sponsors :heart:
 I would like to thank all the sponsors of this project who make it possible for me to continue to improve fzf.
 
 If you'd like to sponsor this project, please visit https://github.com/sponsors/junegunn.
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
